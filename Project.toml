@@ -1,8 +1,8 @@
 name = "Attractors"
 uuid = "f3fd9213-ca85-4dba-9dfd-7fc91308fec7"
+version = "2.0.6"
 authors = ["George Datseris <datseris.george@gmail.com>", "Kalel Rossi", "Alexandre Wagemakers"]
 repo = "https://github.com/JuliaDynamics/Attractors.jl.git"
-version = "2.0.6"
 
 [deps]
 BijectiveHilbert = "91e7fc40-53cd-4118-bd19-d7fcd1de2a54"
@@ -38,7 +38,7 @@ Distances = "0.7, 0.8, 0.9, 0.10"
 Distributions = "0.21, 0.22, 0.23, 0.24, 0.25"
 DynamicalSystemsBase = "3.9.1"
 Makie = "≥ 0.19"
-NearestNeighbors = "0.4.27"
+NearestNeighbors = "0.4.27, 1"
 Neighborhood = "0.2.2"
 OhMyThreads = "0.8"
 Optim = "1.7, 2"
